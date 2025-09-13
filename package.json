@@ -1,0 +1,25 @@
+{
+  "name": "make2ui",
+  "version": "0.1.0",
+  "description": "Convert Figma Make exports to clean React + MUI components",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "packageManager": "pnpm@8.0.0",
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev:sb": "pnpm --filter storybook dev",
+    "test:e2e": "pnpm --filter smoke test",
+    "cli": "tsx tools/cli/bin/make2ui.ts",
+    "clean": "pnpm -r clean",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  },
+  "keywords": ["figma", "react", "mui", "codegen", "design-system"],
+  "author": "make2ui team",
+  "license": "MIT"
+}
